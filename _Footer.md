@@ -1,1 +1,2 @@
-Hello This repo is used to show you things in github.io
+Have Fun with this Mod
+DanLP6
