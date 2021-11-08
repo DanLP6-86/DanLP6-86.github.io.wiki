@@ -1,1 +1,7 @@
-This is the start of the ducumentation of my Mod (@DanLP6)
+# This is the start of the documentation of my Mod (@DanLP6)
+
+## Register:
+
+| Capture                   | Link             |
+| ------------------------- | ---------------- |
+| Support and compatibility | 
