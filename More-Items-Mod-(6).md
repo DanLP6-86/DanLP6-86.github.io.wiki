@@ -2,6 +2,7 @@
 
 ## Register:
 
-| Capture                   | Link             |
-| ------------------------- | ---------------- |
-| Support and compatibility | 
+| Capture                   | Link                                                                     |
+| ------------------------- | ------------------------------------------------------------------------ |
+| Support and compatibility | https://github.com/DanLP6-86/MoreItemsMod6/blob/Documentation/Support.md |
+|
