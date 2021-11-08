@@ -1,2 +1,1 @@
-Have Fun with this Mod
-DanLP6
+## Have Fun with these Mods
