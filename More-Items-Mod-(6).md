@@ -5,4 +5,6 @@
 | Capture                   | Link                                                                     |
 | ------------------------- | ------------------------------------------------------------------------ |
 | Support and compatibility | https://github.com/DanLP6-86/MoreItemsMod6/blob/Documentation/Support.md |
-|
+| All crafting Recipies     | https://github.com/DanLP6-86/MoreItemsMod6/blob/main/Craftinrec.md       |
+| . | . |
+| . | . |
